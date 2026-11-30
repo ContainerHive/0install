@@ -506,17 +506,33 @@
       <manifest-digest sha256new="7RTPZMBQID7HSM3HB5VWPOBYYAB5JZR2ITPT6VFV5JR5F7IAZHPA"/>
       <archive href="https://github.com/ContainerHive/ContainerHive/releases/download/v2.0.2/darwin-arm64.tar.zst" size="83620750" type="application/x-zstd-compressed-tar"/>
     </implementation>
+    <implementation arch="Linux-x86_64" id="sha1new=83e1a58c511929c2dd5f32e04e45fbd4c326cd05" released="2026-11-30" version="2.1.0">
+      <manifest-digest sha256new="M22YASJSVEK4ZHCHIKGXFMIHRGSFDSDJ4K5ZZZZMKS32A45GEM5A"/>
+      <archive href="https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.0/linux-amd64.tar.zst" size="83654450" type="application/x-zstd-compressed-tar"/>
+    </implementation>
+    <implementation arch="Linux-aarch64" id="sha1new=4c92a98c9cee8b0fa03f6b934ff3d0db206a76d0" released="2026-11-30" version="2.1.0">
+      <manifest-digest sha256new="UO3CTHZCTDB2OH2H3I3QUOX574PDXG6QQ6ISCK3COKI7YJHFLROA"/>
+      <archive href="https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.0/linux-arm64.tar.zst" size="79101116" type="application/x-zstd-compressed-tar"/>
+    </implementation>
+    <implementation arch="MacOSX-x86_64" id="sha1new=a671df01df559da7b0c4c4d0bf9d9b980e046815" released="2026-11-30" version="2.1.0">
+      <manifest-digest sha256new="2SQF2JX5YGNGPZ5IREBQRSFFEJL5VRKYG7FKHZZSEKLYCUUUAKRA"/>
+      <archive href="https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.0/darwin-amd64.tar.zst" size="87479913" type="application/x-zstd-compressed-tar"/>
+    </implementation>
+    <implementation arch="MacOSX-aarch64" id="sha1new=7cf3563b986000edf6f12fb7489829e7a164e99e" released="2026-11-30" version="2.1.0">
+      <manifest-digest sha256new="S3AGTAFQX6RUPWJQOAMSHN7DKLDWELRQR3VZWNPMBYLDCRVNFH3A"/>
+      <archive href="https://github.com/ContainerHive/ContainerHive/releases/download/v2.1.0/darwin-arm64.tar.zst" size="83646156" type="application/x-zstd-compressed-tar"/>
+    </implementation>
   </group>
 </interface>
 <!-- Base64 Signature
-iQGzBAABCgAdFiEEHeQ6gS6D5IhtMl/Tp0QF1h7n48cFAmsNNV0ACgkQp0QF1h7n
-48eKkwv/bUziFa/ZqARoxNf/47KkTtZGw4mwXwcKFAXZmq9R6+RyPxhBZyVMvUTb
-TJZiXl09agDEQLYjGHuwlj1JwkC9bnnyy2g1L+Lw12iheABFeq00H0Mh1BSOLCay
-8wkeh1eFADS87FtSSgfOHPxAcfWH6a3FAUE9ZIvjM5RxnO2mfbcK+4Wl56HXvjkK
-15izZkCktS8WmIpXunsK4c2q5JtlOvZg5q/1t9H0WmRXUqmMRmvqPHbYEDU+l3pH
-EW82HyP7Jpm5SBrpwjvr+RA5UnvXMGdlWODTcqBTieEOIT3zlHUVipv6tosKGQ+g
-N5rUF34q2EInrdQEjZvpt9Fk+doKYylHLDWfSsfetgOq7u+aYWD46a2c+03yS2gz
-fla0QCRhg0tfM2vpEP4BxdY+Ix5facbxUcPwuHAnwfJM/3S3sJdcOLAII2maKNjf
-rD9YMLTCqSegvD32B+gT9VjH4cl0wcWghlJX5wZxY0u4lo9iopOKIzQl+N8lsqXS
-tTdM5SfG
+iQGzBAABCgAdFiEEHeQ6gS6D5IhtMl/Tp0QF1h7n48cFAmsNSWwACgkQp0QF1h7n
+48dIaAv8DV891nn5uabwRkSlXT8/RW6JpaHcYM+00seUaitSrjI0Wo1d0lFjaLJu
+wtWRWI+1H9foH5wEG5Y3gEVEv5WIOktlpHMkfKwDmB6gTQbCiqgJgFcF07m21fny
+wxkx0vqIItKExfJV6poySxcCSuCwZYrJ6/djzanKE78Le8wD2qpq1PhD+J+Rqr/m
+ntEuSYpZY/XETWS9aDnpzQ9wiz+Z76q7p6Ct/fgQMJ3+u6bK1n5CGkYAx22g3RWY
+vt8bj9osCOiKrJB2LPJ+82QjqQPOEptN10ycJXUzQ/kQSrPT9d/N5ZNNm8fg/pHv
+O9bqtyXZoHuNPG2asLSR+3fcPVbQaswyqtcZNX4JKjfW3iUD8vBk1m9Kw66Dt4aH
+k95rvcSlGROcw8/nTCRks4BT7DHN3L3k9DImgMIBsCt3vJo+6RXb04IHGoi2Y/Fo
+BRdh5kMD/puvETGbwMQNKe2Uk43FFb2x7I5HPn4lmqiL1+SnDLKT6i5V3msEB7e5
+7loJVniD
 -->
